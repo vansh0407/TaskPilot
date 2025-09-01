@@ -1,0 +1,52 @@
+.weather-recommendations-container {
+  background-color: #f0f4f8;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.weather-info h3 {
+  margin: 0 0 0.5rem;
+  color: #1a253c;
+  font-size: 1.5rem;
+}
+
+.weather-info p {
+  margin: 0;
+  color: #5a677d;
+  font-size: 1rem;
+}
+
+.recommendations h4 {
+  margin: 0 0 1rem;
+  color: #1a253c;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.recommendations-list {
+  display: flex;
+  gap: 1rem;
+}
+
+.recommendation-chip {
+  background-color: #ffffff;
+  border: 1px solid #d1d9e6;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 500;
+}
+
+.recommendation-chip:hover {
+  background-color: #007bff;
+  color: #ffffff;
+  border-color: #007bff;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,77 @@
+.recommendation-card-final {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+}
+
+.recommendation-card-final:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-link-final {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-header-final {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.provider-name-final {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.provider-rating-final {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  background-color: #f5f5f5;
+  padding: 6px 12px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.star-icon-final {
+  color: #ffb703;
+}
+
+.provider-service-final {
+  font-size: 1rem;
+  color: #777;
+  margin: 0 0 20px 0;
+  text-transform: capitalize;
+}
+
+.recommendation-reason-final {
+  background-color: #e3f2fd;
+  color: #023e8a;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: auto; /* Pushes this to the bottom of the card */
+  text-align: center;
+}
+
+.recommendation-reason-final p {
+  margin: 0;
+}

@@ -1,0 +1,146 @@
+/* BookingPage.css */
+.booking-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.booking-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.booking-header p {
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+/* Empty State */
+.empty-booking-prompt {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0f4ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.prompt-icon {
+  font-size: 3.5rem;
+  color: #4e5bec;
+  margin-bottom: 1.5rem;
+}
+
+.empty-booking-prompt h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+}
+
+.empty-booking-prompt p {
+  margin-bottom: 2rem;
+  color: #718096;
+  font-size: 1.1rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.action-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  background-color: #4e5bec;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(78, 91, 236, 0.2);
+}
+
+.action-button:hover {
+  background-color: #3a4be0;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(78, 91, 236, 0.25);
+}
+
+/* Selected Provider Card */
+.selected-provider-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.provider-summary h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.service-type {
+  color: #718096;
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.rate-availability {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.rate {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #4e5bec;
+}
+
+.availability-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.available-now {
+  background: #f0fff4;
+  color: #38a169;
+}
+
+/* Booking Form Container */
+.booking-form-container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+.booking-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.empty-booking-prompt {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f9fafb;
+  border-radius: 16px;
+}

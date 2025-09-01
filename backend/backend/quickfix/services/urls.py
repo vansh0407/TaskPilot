@@ -1,0 +1,56 @@
+# urls.py (Updated to add provider-portfolio-list)
+from django.urls import path
+from .views import (
+    ServiceProviderList, 
+    ServiceProviderDetail, 
+    BookingCreate, 
+    BookingDetail,
+    PastBookingsList,
+    UserProfileListCreate,
+    UserProfileDetail,
+    FavoriteListCreate, 
+    FavoriteDelete, 
+    RecommendProviders,
+    RegisterView,
+    LoginView,
+    CartListCreate,
+    CartDelete,
+    CartConfirm,
+    CategoryList,
+    SubcategoryList,
+    ProviderAnalyticsDetail,
+    provider_performance_chart,
+    PricePredictionView, 
+    ProviderPortfolioList,
+    UserLocationUpdate,
+    ProviderLocationsList
+)
+from .views import ReviewListCreate
+
+urlpatterns = [
+    path("reviews/", ReviewListCreate.as_view(), name="review-list-create"),
+    path('providers/<int:provider_id>/performance-chart/', provider_performance_chart),
+    path('past-bookings/', PastBookingsList.as_view(), name='past-booking-list'),
+    path('categories/', CategoryList.as_view(), name='category-list'),
+    path('categories/<int:category_id>/subcategories/', SubcategoryList.as_view(), name='subcategory-list'),
+    path('provider-analytics/<int:provider_id>/', ProviderAnalyticsDetail.as_view(), name='provider-analytics-detail'),
+    path('service-providers/', ServiceProviderList.as_view(), name='service-provider-list'),
+    path('service-providers/<int:pk>/', ServiceProviderDetail.as_view(), name='service-provider-detail'),
+    path('service-providers/<int:provider_id>/portfolios/', ProviderPortfolioList.as_view(), name='provider-portfolio-list'),
+    path('bookings/', BookingCreate.as_view(), name='booking-list-create'),
+    path('bookings/<int:pk>/', BookingDetail.as_view(), name='booking-detail'),
+    path('cart/', CartListCreate.as_view(), name='cart-list-create'),
+    path('cart/<int:cart_id>/', CartDelete.as_view(), name='cart-delete'),
+    path('cart/confirm/', CartConfirm.as_view(), name='cart-confirm'),
+    path('user-profiles/', UserProfileListCreate.as_view(), name='user-profile-list-create'),
+    path('user-profiles/<str:user_id>/', UserProfileDetail.as_view(), name='user-profile-detail'),
+    path('user-location/<str:user_id>/', UserLocationUpdate.as_view(), name='user-location-update'),
+    path('provider-locations/', ProviderLocationsList.as_view(), name='provider-locations-list'),
+    path('favorites/', FavoriteListCreate.as_view(), name='favorite-list-create'),
+    path('favorites/<int:provider_id>/', FavoriteDelete.as_view(), name='favorite-delete'),
+    path('recommend/', RecommendProviders.as_view(), name='recommend-providers'),
+    path('register/', RegisterView.as_view(), name='register'),
+    path('login/', LoginView.as_view(), name='login'),
+    path('predict-price/', PricePredictionView.as_view(), name='predict-price'),
+
+]

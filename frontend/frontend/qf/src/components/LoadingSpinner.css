@@ -1,0 +1,33 @@
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+  border-radius: 9999px;
+  border: 2px solid #d1d5db;
+  border-top-color: #2563eb;
+}
+
+.spinner-small {
+  width: 1rem;
+  height: 1rem;
+}
+
+.spinner-medium {
+  width: 2rem;
+  height: 2rem;
+}
+
+.spinner-large {
+  width: 3rem;
+  height: 3rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

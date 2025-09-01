@@ -1,0 +1,291 @@
+/* Provider Card Styles */
+.provider-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.provider-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.provider-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 20px 0;
+  margin-bottom: 16px;
+}
+
+.provider-basic-info {
+  flex: 1;
+}
+
+.provider-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+}
+
+.service-type {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.provider-score {
+  background: #f7fafc;
+  border-radius: 8px;
+  padding: 8px 10px;
+  text-align: center;
+  min-width: 50px;
+}
+
+.score-value {
+  display: block;
+  font-weight: 700;
+  font-size: 16px;
+  color: #4e5bec;
+}
+
+.score-label {
+  font-size: 10px;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Card Content */
+.card-content {
+  padding: 0 20px 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Rating Section */
+.rating-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.stars-container {
+  display: flex;
+  margin-right: 8px;
+}
+
+.star {
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+.star-full {
+  color: #FFB020;
+}
+
+.star-half {
+  color: #FFB020;
+  position: relative;
+}
+
+.star-half:before {
+  content: '\f089';
+  position: absolute;
+  left: 0;
+  overflow: hidden;
+  width: 50%;
+}
+
+.star-empty {
+  color: #e2e8f0;
+}
+
+.rating-value {
+  font-weight: 600;
+  color: #2d3748;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.review-count {
+  color: #718096;
+  font-size: 13px;
+}
+
+/* Skills */
+.provider-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.skill-tag {
+  background: #f7fafc;
+  color: #4a5568;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #e2e8f0;
+}
+
+/* Card Details */
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.price-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-label {
+  font-size: 12px;
+  color: #718096;
+  margin-bottom: 2px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4e5bec;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 16px;
+}
+
+.availability-icon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.available-now {
+  background: #f0fff4;
+  color: #38a169;
+}
+
+.available-now .availability-icon {
+  background: #38a169;
+}
+
+.limited-availability {
+  background: #fffaf0;
+  color: #dd6b20;
+}
+
+.limited-availability .availability-icon {
+  background: #dd6b20;
+}
+
+.not-available {
+  background: #fff5f5;
+  color: #e53e3e;
+}
+
+.not-available .availability-icon {
+  background: #e53e3e;
+}
+
+/* Contact Info */
+.contact-info {
+  margin-bottom: 16px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+.contact-item i {
+  margin-right: 10px;
+  color: #718096;
+  width: 16px;
+}
+
+/* Card Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #edf2f7;
+}
+
+.view-profile {
+  font-weight: 600;
+  color: #4e5bec;
+  font-size: 14px;
+}
+
+.card-footer i {
+  color: #a0aec0;
+  transition: transform 0.3s ease;
+}
+
+.provider-card:hover .card-footer i {
+  transform: translateX(4px);
+  color: #4e5bec;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .card-content {
+    padding: 0 16px 16px;
+  }
+  
+  .provider-name {
+    font-size: 16px;
+  }
+  
+  .card-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .availability {
+    align-self: flex-start;
+  }
+}

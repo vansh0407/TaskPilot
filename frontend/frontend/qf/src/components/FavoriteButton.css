@@ -1,0 +1,39 @@
+.favorite-button-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.favorite-button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  color: #ffffff;
+  font-weight: 500;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.favorite {
+  background-color: #dc2626;
+}
+
+.favorite:hover {
+  background-color: #b91c1c;
+}
+
+.not-favorite {
+  background-color: #2563eb;
+}
+
+.not-favorite:hover {
+  background-color: #1d4ed8;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-text {
+  margin-top: 0.5rem;
+  color: #ef4444;
+  font-size: 0.875rem;
+}

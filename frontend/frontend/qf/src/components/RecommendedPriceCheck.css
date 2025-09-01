@@ -1,0 +1,38 @@
+.price-check-card {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    border: 1px solid #dee2e6;
+}
+
+.price-check-card h4 {
+    font-size: 1.25rem;
+    color: #343a40;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.price-check-card p {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 20px;
+}
+
+.price-check-card button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.price-check-card button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
