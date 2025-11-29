@@ -1,0 +1,1 @@
+web: gunicorn quickfix.wsgi --log-file -
